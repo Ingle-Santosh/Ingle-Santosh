@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I’m Santosh 👋
 
-<!--
-**Ingle-Santosh/Ingle-Santosh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
 
-Here are some ideas to get you started:
+I am a **Data Scientist and Lead Consultant** with strong experience in **industrial analytics, manufacturing data, and business intelligence platforms**.  
+I specialize in transforming complex business problems into **scalable, data-driven solutions** using Python, SQL, and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have successfully delivered projects across **yield improvement, quality optimization, downtime reduction, and BI modernization**, working closely with business and engineering stakeholders.
+
+---
+
+## 🛠️ Tech Stack
+
+### 👨‍💻 Programming & Data
+- **Languages:** Python, SQL  
+- **Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, NLTK  
+- **Deep Learning:** Pytorch, Keras (CNN, RNN, LSTM)  
+
+### 🤖 Machine Learning
+- Regression: Linear, Logistic  
+- Classification: Decision Tree, Random Forest, Naive Bayes, kNN, AdaBoost, xgboost
+- Clustering
+- NLP & Time Series Analysis  
+
+### 📊 BI & Data Engineering
+- Apache Superset, Power BI, Excel  
+- MySQL, PostgreSQL, IBM DB2  
+- ETL, Data Modeling, Statistical Analysis  
+
+## 📌 Interests
+
+- Industrial & Manufacturing Analytics  
+- Applied Machine Learning  
+- Business Intelligence Platforms  
+- Data-Driven Decision Systems
+
