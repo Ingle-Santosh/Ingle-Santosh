@@ -2,7 +2,7 @@
 
 ## 🚀 About Me
 
-I am a **Data Scientist and Lead Consultant** with strong experience in **industrial analytics, manufacturing data, and business intelligence platforms**.  
+I am a **Data Scientist and Technical Lead** with strong experience in **banking domain, industrial analytics, manufacturing data, and business intelligence platforms**.  
 I specialize in transforming complex business problems into **scalable, data-driven solutions** using Python, SQL, and Machine Learning.
 
 I have successfully delivered projects across **yield improvement, quality optimization, downtime reduction, and BI modernization**, working closely with business and engineering stakeholders.
